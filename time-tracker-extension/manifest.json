@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Time Tracker Extension",
+  "version": "1.0",
+  "description": "A Chrome extension to track time spent on websites.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Time Tracker"
+  }
+}
